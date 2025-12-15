@@ -1,0 +1,43 @@
+Privacy Policy for SnapBill
+Last updated: December 15, 2025
+
+SnapBill ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application (the "App").
+
+1. Information We Collect
+A. Information You Provide
+When you use SnapBill, you may provide the following information:
+
+Business Information: Your business name, email, phone number, and address (used for generating invoices).
+Client Information: Names, emails, and phone numbers of your clients.
+Invoice Data: Service details, prices, and notes.
+Media: Photos (e.g., "Before" and "After" work images) that you attach to invoices.
+B. Automatically Collected Information
+Device Information: We may collect device model, operating system, and unique device identifiers for analytics and bug reporting.
+Usage Data: Information about how you use the app (e.g., features accessed) to help us improve the user experience.
+2. How We Use Your Information
+We use the collected information for the following purposes:
+
+Core Functionality: To generate, manage, and share PDF invoices.
+Data Synchronization: To sync your data across devices using Google Cloud Firestore.
+Improvement: To analyze app performance and fix stability issues.
+3. Data Storage and Security
+Cloud Storage: Your data (invoices, clients, photos) is stored securely on Google Firebase (Firestore and Cloud Storage).
+Security: We implement security measures to protect your data, including user authentication and secure data transmission (HTTPS).
+Isolation: Your data is logically isolated and accessible only by you through your authenticated account.
+4. Third-Party Services
+We use the following third-party services which may collect information used to identify you:
+
+Google Firebase: For authentication, database, and storage services. Google Privacy Policy
+5. Permissions
+The App requires the following permissions to function:
+
+Camera/Storage: To take and attach photos to your invoices.
+Internet: To sync data with the cloud.
+6. Your Rights
+Access & Delete: You can delete your account and all associated data directly within the App settings.
+Export: You can export your data via the backup feature in the App.
+7. Contact Us
+If you have any questions about this Privacy Policy, please contact us at:
+
+Email: 
+mohd.ashu@gmail.com
